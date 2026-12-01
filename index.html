@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prompta · Obrigado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b0b0c;--or:#ff5b1f;--gr:#2a2a2e;--soft:#bdbcb7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--ink);color:#fff;font:17px/1.6 Inter,system-ui,sans-serif;display:flex;flex-direction:column}
+main{flex:1;display:grid;place-items:center;padding:48px max(5vw,18px)}
+.card{max-width:600px;width:100%;text-align:center}
+.logo{display:inline-flex;align-items:center;gap:10px;font:700 24px 'Space Grotesk',sans-serif;letter-spacing:-.03em;margin-bottom:40px}
+.logo b{color:var(--or)}
+.check{width:84px;height:84px;border-radius:50%;background:var(--or);display:grid;place-items:center;margin:0 auto 26px}
+h1{font:700 clamp(34px,5vw,48px)/1.08 'Space Grotesk',sans-serif;letter-spacing:-.03em;margin:0 0 16px;text-wrap:balance}
+.lead{color:var(--soft);font-size:18px;margin:0 auto 36px;max-width:500px}
+ol{list-style:none;padding:0;margin:0;display:grid;gap:12px;text-align:left}
+li{display:flex;gap:16px;align-items:flex-start;background:#17171a;border:1px solid var(--gr);border-radius:16px;padding:18px 20px}
+li b{font:700 20px 'Space Grotesk',sans-serif;color:var(--or);flex:none;width:22px}
+li span{color:#e6e4de}
+.help{margin-top:32px;font-size:15px;color:var(--soft)}
+.help strong{color:#fff}
+footer{text-align:center;font-size:13px;color:#8f8e89;padding:0 18px 32px}
+</style>
+</head>
+<body>
+<main>
+<div class="card">
+<div class="logo"><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="none" stroke="#ff5b1f" stroke-width="5"/><polyline points="19,22 29,32 19,42" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><line x1="34" y1="42" x2="46" y2="42" stroke="#ff5b1f" stroke-width="5" stroke-linecap="round"/></svg><span>prompta<b>_</b></span></div>
+<div class="check" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b0b0c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="4,12 10,18 20,6"/></svg></div>
+<h1>Obrigado pela sua compra!</h1>
+<p class="lead">Seu pedido foi confirmado e o acesso ao material já está a caminho do seu e-mail.</p>
+<ol>
+<li><b>1</b><span>Abra o e-mail que você usou na compra e procure a mensagem da Kiwify com o acesso.</span></li>
+<li><b>2</b><span>Não encontrou? Confira as pastas de spam, lixo eletrônico e promoções.</span></li>
+<li><b>3</b><span>Baixe o PDF e comece pelos primeiros capítulos. Em uma tarde o Claude já está trabalhando para a sua empresa.</span></li>
+</ol>
+<p class="help">Precisa de ajuda com o acesso? Fale com a gente: <strong>contato@prompta.com.br</strong></p>
+</div>
+</main>
+<footer>Prompta · Material educacional independente, sem afiliação com a Anthropic. “Claude” é marca da Anthropic, PBC.</footer>
+</body>
+</html>
